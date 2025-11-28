@@ -1,6 +1,7 @@
-glass_breaker_group:
+bypass_group:
   - root
 
 freezing_dates:
-  from: 2025-11-05
-  to: 2025-11-05
+  End of the Year:
+    from: 2025-12-24
+    to: 2026-01-02
